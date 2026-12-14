@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Прогресс — юридические услуги в Краснодаре</title>
+<meta name="claude:search" content="Одностраничный сайт компании «Прогресс» из Краснодара: юридические услуги и помощь в подготовке документов к нотариусу. Посетитель читает об услугах, порядке работы и находит контакты.">
 <link href="https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&family=PT+Serif:wght@400;700&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light;--bg:#fffdf8;--ink:#2b2210;--soft:#62573f;--seal:#815f0e;--line:#eadfc2;--panel:#fbf1d6;--on:#fff;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
@@ -26,6 +27,24 @@ button{background:var(--seal);color:var(--on);font-weight:700;cursor:pointer}
 details{padding:12px 0;border-bottom:1px solid var(--line)}
 summary{cursor:pointer;font-weight:700}
 #out{white-space:pre-line}
+.pics{margin:28px 0}
+figure{margin:0}
+figure svg{display:block;width:100%;border-radius:8px;transition:transform .3s}
+figure:hover svg{transform:scale(1.03)}
+figcaption{margin-top:8px;font-size:15px;color:var(--soft)}
+.tl{--p:0%;list-style:none;position:relative;margin-top:28px;padding-left:36px}
+.tl::before,.tl::after{content:"";position:absolute;left:8px;top:0;width:3px;height:100%;background:var(--line)}
+.tl::after{height:var(--p);background:var(--seal)}
+.tl li{position:relative;margin:0 0 16px;transition:opacity .6s,transform .6s}
+.tl li::before{content:"";position:absolute;z-index:1;left:-35px;top:20px;width:17px;height:17px;border-radius:50%;background:var(--bg);border:3px solid var(--seal);transition:background .3s,transform .3s}
+.tl li.on::before{background:var(--seal);transform:scale(1.2)}
+.tl li.wait{opacity:0;transform:translateX(40px)}
+.tl details{background:var(--panel);border:0;border-radius:8px;padding:14px 16px}
+.tl summary span{display:block;font-weight:400;font-size:14px;color:var(--seal)}
+.tl details p{margin-top:8px}
+.tl details[open] p{animation:in .4s}
+.tl .next details{background:none;border:2px dashed var(--seal)}
+@media(prefers-reduced-motion:reduce){.tl li,.tl details p{transition:none;animation:none!important}}
 a{color:var(--seal)}
 a:focus-visible{outline:3px solid var(--seal);outline-offset:3px}
 nav a{text-decoration:none;padding:7px 14px;border:2px solid var(--seal);border-radius:999px;background:linear-gradient(var(--seal),var(--seal)) left/0 100% no-repeat;transition:background-size .35s,color .35s,transform .2s,box-shadow .2s;animation:in .5s backwards}
@@ -65,8 +84,25 @@ footer{padding:24px 0;border-top:1px solid var(--line);font-size:15px}
 </div>
 <div><svg class="big" viewBox="70 36 194 248" role="img" aria-label="Логотип компании «Прогресс»"><use href="#mark"/></svg></div>
 </div>
-<section id="o-nas"><div class="w"><h2>О компании</h2><div class="cols"><div><h3>Понятно</h3><p>Объясняем без сложных терминов, что происходит с вашим делом.</p></div><div><h3>Честно</h3><p>Заранее говорим о сроках, стоимости и возможных рисках.</p></div><div><h3>Бережно</h3><p>Сохраняем конфиденциальность ваших документов и обращений.</p></div></div></div></section>
-<section id="istoriya"><div class="w"><h2>История</h2><p><b>2026 год.</b> В Краснодаре открылась компания «Прогресс». Мы начали с простой идеи: юридическая помощь должна быть понятной людям и бизнесу.</p><p><b>Дальше.</b> Наша история только начинается. Мы хотим расширять перечень услуг и растить команду.</p></div></section>
+<section id="o-nas"><div class="w"><h2>О компании</h2><p>«Прогресс» — краснодарская компания, открытая в 2026 году. Мы помогаем людям и бизнесу разобраться в правовых вопросах, подготовить документы и спокойно пройти путь до результата.</p>
+<div class="cols pics">
+<figure><svg viewBox="0 0 300 190" role="img" aria-label="Рисунок: вход в офис"><path fill="#fbf1d6" d="M0 0h300v190H0z"/><path fill="#c2901b" d="M45 35h210v135H45z"/><path fill="#815f0e" d="M35 25h230v18H35zM127 90h46v80h-46z"/><path fill="#fff" d="M65 65h42v45H65zM193 65h42v45h-42z"/><path fill="#62573f" d="M0 170h300v20H0z"/><text x="150" y="72" text-anchor="middle" fill="#fff" font-size="20">51</text></svg><figcaption>Офис на улице Красной, 51</figcaption></figure>
+<figure><svg viewBox="0 0 300 190" role="img" aria-label="Рисунок: документы и ручка"><path fill="#815f0e" d="M0 0h300v190H0z"/><path fill="#fff" d="M75 20h125v155H75z"/><path stroke="#c2901b" stroke-width="6" d="M95 50h85M95 70h85M95 90h60M95 110h85"/><circle cx="165" cy="145" r="18" fill="none" stroke="#3146b8" stroke-width="4"/><path stroke="#ffd96e" stroke-width="11" d="M215 165l45-120"/></svg><figcaption>Проверяем каждый документ</figcaption></figure>
+<figure><svg viewBox="0 0 300 190" role="img" aria-label="Рисунок: консультация за столом"><path fill="#fbf1d6" d="M0 0h300v190H0z"/><g fill="#815f0e"><circle cx="80" cy="65" r="24"/><path d="M40 140q0-48 40-48t40 48z"/></g><g fill="#c2901b"><circle cx="220" cy="65" r="24"/><path d="M180 140q0-48 40-48t40 48z"/></g><path fill="#62573f" d="M25 138h250v14H25zM55 152h10v38H55zM235 152h10v38h-10z"/><path fill="#fff" d="M125 125h50v13h-50z"/></svg><figcaption>Слушаем и объясняем</figcaption></figure>
+</div>
+<div class="cols"><div><h3>Кому помогаем</h3><p>Семьям в вопросах наследства, жилья и брачных отношений. Работникам в трудовых спорах. Предпринимателям с регистрацией, договорами и претензиями.</p></div><div><h3>Как общаемся</h3><p>Сначала слушаем, потом объясняем варианты простыми словами. Вы получаете список документов и понятный порядок шагов.</p></div><div><h3>Наша цель</h3><p>Чтобы за юридической помощью приходили без страха и уходили с ясным планом.</p></div></div>
+<h3 style="margin-top:32px">Наши принципы</h3><ul><li><b>Понятно:</b> объясняем без сложных терминов.</li><li><b>Честно:</b> заранее говорим о сроках, стоимости и рисках.</li><li><b>Бережно:</b> сохраняем конфиденциальность документов и обращений.</li></ul></div></section>
+<section id="istoriya"><div class="w"><h2>История</h2><p>Нам меньше года, но за это время мы прошли путь от разговора за кухонным столом до офиса на Красной. Нажмите на этап, чтобы прочитать подробности.</p>
+<ol class="tl">
+<li><details open><summary><span>Январь 2026</span>Идея</summary><p>Всё началось с обычной истории: знакомая семья три раза ходила к нотариусу по наследственному делу и каждый раз узнавала, что не хватает ещё одной бумаги. Так появилась мысль создать место, где человеку заранее объяснят весь путь и помогут собрать документы.</p></details></li>
+<li><details><summary><span>Февраль 2026</span>Правила, по которым мы работаем</summary><p>Ещё до открытия мы записали три принципа: говорить понятно, называть стоимость заранее и не обещать того, что не зависит от нас. Тогда же выбрали название «Прогресс»: каждое обращение должно продвигать человека к решению.</p></details></li>
+<li><details><summary><span>Март 2026</span>Регистрация и логотип</summary><p>Компания официально появилась в Краснодаре. Логотип напоминает букву «П» и дверной проём: мы хотели, чтобы за нашей дверью сложные вопросы становились проще.</p></details></li>
+<li><details><summary><span>Май 2026</span>Офис на Красной, 51</summary><p>Мы открыли двери в центре города. В первые недели чаще всего спрашивали о договорах аренды, доверенностях и наследстве.</p></details></li>
+<li><details><summary><span>Июль 2026</span>Помощь бизнесу</summary><p>К нам начали обращаться предприниматели. Мы добавили регистрацию ИП и ООО, проверку договоров и подготовку претензий.</p></details></li>
+<li><details><summary><span>Сентябрь 2026</span>Сопровождение у нотариуса</summary><p>Мы выделили отдельное направление: проверяем пакет документов, составляем проекты и подсказываем, что взять с собой, чтобы хватило одного визита.</p></details></li>
+<li><details><summary><span>Декабрь 2026</span>Сайт и первые итоги</summary><p>Мы запустили сайт с разделом записи. Главный итог года: людям важны не громкие слова, а ясный план действий.</p></details></li>
+<li class="next"><details><summary><span>2027</span>Что дальше</summary><p>Планируем расширить команду, запустить онлайн-консультации и проводить бесплатные дни правовой помощи.</p></details></li>
+</ol></div></section>
 <section id="uslugi"><div class="w">
 <h2>Услуги</h2>
 <div class="cols">
@@ -84,13 +120,19 @@ footer{padding:24px 0;border-top:1px solid var(--line);font-size:15px}
 <section id="kontakty"><div class="w">
 <h2>Контакты</h2>
 <div class="cols">
-<div><h3>Связаться</h3><p>Телефон: +7 (___) ___-__-__<br>Эл. почта: укажите адрес</p></div>
+<div><h3>Связаться</h3><p>Телефон: <a href="tel:+79997772345">+7 (999) 777-23-45</a><br>Эл. почта: укажите адрес</p></div>
 <div><h3>Офис</h3><p>г. Краснодар, ул. Красная, 51<br>Пн–Пт, 9:00–18:00</p></div>
 </div>
 </div></section>
 </main>
 <footer><div class="w"><p>© 2026 «Прогресс», Краснодар</p></div></footer>
 <script>
+(function(){var t=document.querySelector('.tl'),items=t.querySelectorAll('li');
+if(!('IntersectionObserver' in window))return;
+var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.remove('wait');x.target.classList.add('on');io.unobserve(x.target)}})},{rootMargin:'0px 0px -15% 0px'});
+items.forEach(function(li){li.classList.add('wait');io.observe(li)});
+function line(){var r=t.getBoundingClientRect(),v=(innerHeight*.75-r.top)/r.height;t.style.setProperty('--p',Math.max(0,Math.min(1,v))*100+'%')}
+addEventListener('scroll',line,{passive:true});addEventListener('resize',line);line()})();
 document.getElementById('f').addEventListener('submit',function(e){e.preventDefault();var d=new FormData(this),o=document.getElementById('out');o.textContent='Онлайн-отправка пока не подключена. Скопируйте текст и отправьте нам или продиктуйте по телефону.\n\nИмя: '+d.get('n')+'\nТелефон: '+d.get('t')+'\nТема: '+d.get('s')+'\nДата: '+(d.get('d')||'любая')+'\nВопрос: '+(d.get('q')||'не указан');o.hidden=false});
 </script>
 </body>
