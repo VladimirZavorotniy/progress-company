@@ -4,14 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Прогресс — юридические услуги в Краснодаре</title>
-<meta name="claude:search" content="Одностраничный сайт компании «Прогресс» из Краснодара: юридические услуги и помощь в подготовке документов к нотариусу. Посетитель читает об услугах, порядке работы и находит контакты.">
 <link href="https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&family=PT+Serif:wght@400;700&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light;--bg:#fffdf8;--ink:#2b2210;--soft:#62573f;--seal:#815f0e;--line:#eadfc2;--panel:#fbf1d6;--on:#fff;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#1a150b;--ink:#f7efdc;--soft:#c9bc9c;--seal:#ffd96e;--line:#403418;--panel:#28200f;--on:#1a150b}}
-:root[data-theme="dark"]{color-scheme:dark;--bg:#1a150b;--ink:#f7efdc;--soft:#c9bc9c;--seal:#ffd96e;--line:#403418;--panel:#28200f;--on:#1a150b}
+:root{color-scheme:light;--bg:#f5f7fc;--ink:#14224a;--soft:#4b587a;--seal:#2b4793;--line:#d8deee;--panel:#e8edfa;--on:#fff;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0c1326;--ink:#eef1fb;--soft:#b3bdd9;--seal:#ffd96e;--line:#27335a;--panel:#162142;--on:#0c1326}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#0c1326;--ink:#eef1fb;--soft:#b3bdd9;--seal:#ffd96e;--line:#27335a;--panel:#162142;--on:#0c1326}
 *{box-sizing:border-box;margin:0}
-html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
 body{background:var(--bg);color:var(--ink);font:17px/1.55 "PT Sans",Arial,sans-serif}
 .w{max-width:960px;margin:auto;padding:0 20px}
 h1,h2,h3,.logo{font-family:"PT Serif",Georgia,serif;line-height:1.2}
@@ -56,6 +55,20 @@ nav a:nth-child(4){animation-delay:.21s}
 nav a:nth-child(5){animation-delay:.28s}
 nav a:nth-child(6){animation-delay:.35s}
 nav a:nth-child(7){animation-delay:.42s}
+[hidden]{display:none!important}
+header{--seal:#ffd96e;--on:#14224a;background:#14224a;position:sticky;top:env(safe-area-inset-top,0px);z-index:5}
+header .logo{color:#fff;text-decoration:none}
+.burger{display:grid;gap:5px;padding:11px 10px;background:none;border:2px solid var(--seal);border-radius:10px}
+.burger i{display:block;width:24px;height:3px;border-radius:2px;background:var(--seal);transition:transform .3s,opacity .3s}
+.burger[aria-expanded=true] i:nth-child(1){transform:translateY(8px) rotate(45deg)}
+.burger[aria-expanded=true] i:nth-child(2){opacity:0}
+.burger[aria-expanded=true] i:nth-child(3){transform:translateY(-8px) rotate(-45deg)}
+header nav{display:none;position:absolute;top:100%;right:0;width:min(300px,100%);max-height:75vh;overflow:auto;flex-direction:column;flex-wrap:nowrap;gap:10px;padding:16px;background:#14224a;color:#fff;border-radius:0 0 0 16px;box-shadow:0 14px 28px rgba(0,0,0,.35)}
+header nav.open{display:flex}
+header nav a{color:#fff;flex:none}
+header nav a[aria-current]{background-size:100% 100%;color:var(--on)}
+nav a:nth-child(8){animation-delay:.49s}
+main section{border-top:0;min-height:60vh}
 @keyframes in{from{opacity:0;transform:translateY(-14px)}}
 @media(prefers-reduced-motion:reduce){nav a{animation:none;transition:none}html{scroll-behavior:auto}}
 .hero{display:flex;gap:40px;align-items:center;padding-top:48px;padding-bottom:64px;flex-wrap:wrap}
@@ -74,7 +87,7 @@ footer{padding:24px 0;border-top:1px solid var(--line);font-size:15px}
 </style>
 </head>
 <body>
-<header><div class="w"><div class="logo"><svg viewBox="70 36 194 248" aria-hidden="true"><g id="mark" stroke="#3f73a8" stroke-width="3"><path fill="#c2901b" d="M76 43H192V75H76z"/><path fill="#ffd96e" d="M76 75H108V277H76z"/><path fill="#815f0e" d="M192 42H258L224 276H191z"/></g></svg>Прогресс</div><nav><a href="#o-nas">О компании</a><a href="#istoriya">История</a><a href="#uslugi">Услуги</a><a href="#poryadok">Порядок работы</a><a href="#voprosy">Вопросы</a><a href="#zapis">Запись</a><a href="#kontakty">Контакты</a></nav></div></header>
+<header><div class="w"><a class="logo" href="#home"><svg viewBox="70 36 194 248" aria-hidden="true"><g id="mark" stroke="#3f73a8" stroke-width="3"><path fill="#c2901b" d="M76 43H192V75H76z"/><path fill="#ffd96e" d="M76 75H108V277H76z"/><path fill="#815f0e" d="M192 42H258L224 276H191z"/></g></svg>Прогресс</a><button class="burger" type="button" aria-label="Меню" aria-expanded="false"><i></i><i></i><i></i></button><nav><a href="#home">Главная</a><a href="#o-nas">О компании</a><a href="#istoriya">История</a><a href="#uslugi">Услуги</a><a href="#poryadok">Порядок работы</a><a href="#voprosy">Вопросы</a><a href="#zapis">Запись</a><a href="#kontakty">Контакты</a></nav></div></header>
 <main>
 <div class="w hero">
 <div>
@@ -127,6 +140,15 @@ footer{padding:24px 0;border-top:1px solid var(--line);font-size:15px}
 </main>
 <footer><div class="w"><p>© 2026 «Прогресс», Краснодар</p></div></footer>
 <script>
+(function(){var h=document.querySelector('.hero'),s=document.querySelectorAll('main section'),n=document.querySelector('header nav'),b=document.querySelector('.burger');
+function menu(o){n.classList.toggle('open',o);b.setAttribute('aria-expanded',o)}
+function show(){var id=location.hash.slice(1),cur=null;s.forEach(function(x){if(x.id===id)cur=x});s.forEach(function(x){x.hidden=x!==cur});h.hidden=!!cur;
+n.querySelectorAll('a').forEach(function(a){a.getAttribute('href')==='#'+(cur?id:'home')?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current')});
+menu(false);scrollTo(0,0);dispatchEvent(new Event('resize'))}
+b.addEventListener('click',function(){menu(!n.classList.contains('open'))});
+n.addEventListener('click',function(){menu(false)});
+addEventListener('keydown',function(e){if(e.key==='Escape')menu(false)});
+addEventListener('hashchange',show);show()})();
 (function(){var t=document.querySelector('.tl'),items=t.querySelectorAll('li');
 if(!('IntersectionObserver' in window))return;
 var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.remove('wait');x.target.classList.add('on');io.unobserve(x.target)}})},{rootMargin:'0px 0px -15% 0px'});
